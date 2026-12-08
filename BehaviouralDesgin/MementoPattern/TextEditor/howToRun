@@ -1,0 +1,3 @@
+to run this one if its bash(probably) 
+first compile --- javac *.java
+  then run java Main

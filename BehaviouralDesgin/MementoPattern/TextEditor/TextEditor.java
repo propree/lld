@@ -10,7 +10,7 @@ public class TextEditor{
         return content;
     }
     //saving the current state
-    public Memento Save(){
+    public Memento save(){
 return new Memento(content);//when we save we create a new Memento object containing content
     }
     //restoring the previous state
@@ -25,7 +25,7 @@ return new Memento(content);//when we save we create a new Memento object contai
             this.content=content;
         }
         private String getContent(){
-            reutrn content;
+            return content;
         }
     }
 }
